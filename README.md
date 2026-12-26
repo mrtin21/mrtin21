@@ -21,7 +21,7 @@ Photographer since 2012, A.VAPA member (Vietnam Association of Photographic Arti
 
 **[BePro](https://github.com/mrtin21/BePro)**: bộ phần mềm AI chỉnh ảnh và video miễn phí, mã nguồn mở, chạy hoàn toàn trên máy. Free, open-source, fully offline AI photo & video tools.
 
-| | |
+| Phần mềm / App | Làm gì / What it does |
 |---|---|
 | **BeWe** | Ảnh chụp liên tục → video timelapse khoá mắt con vật · Burst photos → eye-locked wildlife timelapse |
 | **BeSe** | Chỉnh chân dung · Portrait retouching |
